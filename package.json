@@ -1,0 +1,2 @@
+{ "name": "camadas", "private": true, "type": "module", "description": "Camadas de segurança portáteis: YubiKey, biometria, autenticador e códigos de recuperação",
+  "scripts": { "test": "node --test testes/" }, "dependencies": { "@simplewebauthn/server": "^14.2.1", "qrcode": "^1.5.4" } }
