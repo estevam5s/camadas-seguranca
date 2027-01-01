@@ -1,2 +1,20 @@
-{ "name": "camadas", "private": true, "type": "module", "description": "Camadas de segurança portáteis: YubiKey, biometria, autenticador e códigos de recuperação",
-  "scripts": { "test": "node --test testes/" }, "dependencies": { "@simplewebauthn/server": "^14.2.1", "qrcode": "^1.5.4" } }
+{
+  "name": "camadas",
+  "private": true,
+  "type": "module",
+  "version": "2.0.0",
+  "description": "Camadas de segurança portáteis: YubiKey, biometria, autenticador e códigos de recuperação",
+  "scripts": {
+    "test": "node --test testes/",
+    "montar": "node sql/montar.mjs"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "^14.2.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.4.0",
+    "@simplewebauthn/browser": "^14.2.0",
+    "esbuild": "^0.28.2"
+  }
+}

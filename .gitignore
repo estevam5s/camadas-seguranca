@@ -1,5 +1,4 @@
+node_modules
+sql/saida
+npm.log
 ._*
-.DS_Store
-node_modules/
-__pycache__/
-.env*
